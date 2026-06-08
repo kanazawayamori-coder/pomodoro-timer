@@ -71,6 +71,8 @@ def show_stats():
 
 
 def countdown(total_seconds, label, color):
+    if total_seconds <= 0:
+        return True
     start = time.time()
     try:
         while True:
